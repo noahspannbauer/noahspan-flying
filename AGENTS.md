@@ -1,0 +1,1 @@
+- When calling consolidated Gitea MCP tools (`issue_read`, `issue_write`, `pull_request_read`, `pull_request_write`, `repo_read`, etc.), always inspect the tool schema and pass the required `method` argument (e.g., `"method": "get"` for `issue_read`).
